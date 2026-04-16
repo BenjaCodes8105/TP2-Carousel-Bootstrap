@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sneaker 2026 - Benjamín</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body { background-color: #000; overflow-x: hidden; color: #fff; }
+        .carousel-item img { height: 550px; object-fit: cover; filter: brightness(0.6); }
+        .text-lila { color: #6a1b9a; }
+        .btn-lila { background-color: #6a1b9a; color: white; border: none; }
+        .btn-lila:hover { background-color: #4a148c; color: white; }
+        .carousel-caption { bottom: 20%; background: rgba(0,0,0,0.5); padding: 20px; border-radius: 15px; }
+        .bg-lila { background-color: #6a1b9a; color: white; }
+        .sneaker-row { background: #0a0a0a; border-radius: 20px; margin-bottom: 40px; overflow: hidden; border: 1px solid #222; }
+        .img-container img { width: 100%; height: 100%; object-fit: cover; min-height: 350px; }
+        .desc-container { padding: 40px; }
+        .price-range { font-size: 1.3rem; font-weight: bold; color: #6a1b9a; display: block; margin-top: 15px; }
+        hr.divider { border-top: 3px solid #6a1b9a; width: 60px; opacity: 1; margin: 20px 0; }
+    </style>
+</head>
+<body>
+
+    <div class="container-fluid bg-white py-5 text-center shadow-sm">
+        <h1 class="display-1 fw-bold text-uppercase" style="letter-spacing: -2px; color: #000;">
+            Sneaker <span class="text-lila">2026</span>
+        </h1>
+        <p class="lead text-muted">La guía definitiva de calzado para este año.</p>
+        <div class="d-flex justify-content-center gap-2">
+            <span class="badge rounded-pill bg-dark">Adidas</span>
+            <span class="badge rounded-pill bg-primary">Vans</span>
+            <span class="badge rounded-pill bg-danger">DC</span>
+            <span class="badge rounded-pill bg-info">Nike</span>
+        </div>
+    </div>
+
+    <header>
+        <div id="miCarrusel" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+            <div class="carousel-inner">
+
+                <div class="carousel-item active">
+                    <img src="https://assets.adidas.com/images/w_1880,f_auto,q_auto/b3cbd085f785465c8c84b9630b7d0e99_9366/IF8823_41_detail.jpg" class="d-block w-100">
+                    <div class="carousel-caption">
+                        <h2 class="fw-bold text-uppercase">Adidas: Adi2000</h2>
+                        <p>Inspiradas en el skate de finales de los 90. Estilo robusto y técnico.</p>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?q=80&w=1200&h=550&fit=crop" class="d-block w-100">
+                    <div class="carousel-caption">
+                        <h2 class="fw-bold text-uppercase">Vans: Knu Skool</h2>
+                        <p>El regreso de las siluetas acolchadas con la mística Off The Wall.</p>
+                    </div>
+                </div>
+
+                <div class="carousel-item">
+                    <img src="https://m.media-amazon.com/images/S/aplus-media/vc/8d22d420-aa76-4653-8356-70c789e546cb.__CR0,0,970,600_PT0_SX970_V1___.jpg" class="d-block w-100">
+                    <div class="carousel-caption">
+                        <h2 class="fw-bold text-uppercase">DC Shoes: Court Graffik</h2>
+                        <p>La leyenda del skate. Logos grandes y máxima durabilidad.</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#miCarrusel" data-bs-slide="prev">
+                <span class="carousel-control-prev-icon"></span>
+            </button>
+
+            <button class="carousel-control-next" type="button" data-bs-target="#miCarrusel" data-bs-slide="next">
+                <span class="carousel-control-next-icon"></span>
+            </button>
+
+        </div>
+    </header>
+
+    <main class="container py-5">
+
+        <div class="row sneaker-row align-items-center g-0">
+            <div class="col-md-5 img-container">
+                <img src="https://assets-global.website-files.com/6179bd8bf2c3bb015c1fa461/635722a7df1b2b25cd8ecf66_1.jpg">
+            </div>
+            <div class="col-md-7 desc-container">
+                <h2 class="text-lila fw-bold">Adidas Adimatic</h2>
+                <hr class="divider">
+                <p>Las Adimatic son el equilibrio perfecto entre lo retro y lo moderno. Su diseño robusto inspirado en el skate de los 90 no solo aporta presencia, sino también una sensación de seguridad al caminar. La gamuza gruesa le da ese toque premium que automáticamente levanta cualquier outfit.
+Son ideales para el día a día: resistentes, cómodas y con una estética que transmite personalidad sin que tengas que esforzarte demasiado. Si querés algo que destaque sin ser exagerado, esta es una apuesta segura.</p>
+                <span class="price-range">$185.000 - $210.000</span>
+            </div>
+        </div>
+
+        <div class="row sneaker-row align-items-center g-0">
+            <div class="col-md-5 img-container">
+                <img src="https://www.vans.com.au/media/catalog/product/cache/6abe8630b46db5a83670874e5572d16c/v/n/vn00ctnya6_nvy_01.jpg">
+            </div>
+            <div class="col-md-7 desc-container">
+                <h2 class="text-lila fw-bold">Vans Speed LS</h2>
+                <hr class="divider">
+                <p>Las Vans Speed LS mezclan lo clásico con una onda técnica que está muy en tendencia. La combinación de materiales no solo suma comodidad, sino que también le da un look más trabajado y moderno.
+Son perfectas si buscás versatilidad: te sirven para la facultad, salir o estar todo el día en movimiento. Es ese tipo de zapatilla que te acompaña en todo y siempre queda bien.</p>
+                <span class="price-range">$175.000 - $195.000</span>
+            </div>
+        </div>
+
+        <div class="row sneaker-row align-items-center g-0">
+            <div class="col-md-5 img-container">
+                <img src="https://images.puma.com/image/upload/f_auto,q_auto,b_rgb:fafafa,w_600,h_600/global/389267/01/fnd/ARG/fmt/png/Zapatillas-PUMA-180">
+            </div>
+            <div class="col-md-7 desc-container">
+                <h2 class="text-lila fw-bold">Puma-180</h2>
+                <hr class="divider">
+                <p>Las Puma-180 son básicamente comodidad total. Su estructura acolchada hace que cada paso se sienta suave, como si estuvieras caminando sobre algo más liviano de lo normal.
+Además, tienen esa estética Y2K que está pegando fuerte, así que no solo vas cómodo, sino también con mucho estilo. Son ideales si pasás muchas horas afuera y no querés terminar con los pies destruidos.</p>
+                <span class="price-range">$160.000 - $180.000</span>
+            </div>
+        </div>
+
+        <div class="row sneaker-row align-items-center g-0">
+            <div class="col-md-5 img-container">
+                <img src="https://sneakerbardetroit.com/wp-content/uploads/2023/02/New-Balance-9060-Black-White-U9060AAA-Release-Date-3.jpeg">
+            </div>
+            <div class="col-md-7 desc-container">
+                <h2 class="text-lila fw-bold">New Balance 9060</h2>
+                <hr class="divider">
+                <p>La New Balance 9060 juega en otra liga. Está pensada para los que quieren lo mejor en comodidad y diseño al mismo tiempo. La amortiguación es de otro nivel, se siente apenas las usás.
+Visualmente tiene una presencia fuerte pero elegante, lo que hace que cualquier outfit suba de nivel automáticamente. Si querés algo que destaque y se note que es de gama alta, esta es la indicada.</p>
+                <span class="price-range">$250.000 - $290.000</span>
+            </div>
+        </div>
+
+        <div class="row sneaker-row align-items-center g-0">
+            <div class="col-md-5 img-container">
+                <img src="https://straye.com/cdn/shop/files/Logan-Blue2_1200x.jpg?v=1736556954">
+            </div>
+            <div class="col-md-7 desc-container">
+                <h2 class="text-lila fw-bold">Straye Logan Flame</h2>
+                <hr class="divider">
+                <p>Las Straye Logan Flame son para meter actitud. El diseño con llamas no pasa desapercibido y le da un toque distinto a cualquier look.
+Son livianas, cómodas y re prácticas para el día a día. Además, tienen una relación precio-calidad muy buena, así que si buscás algo con estilo sin gastar tanto, esta es una opción que rinde muchísimo.</p>
+                <span class="price-range">$50.000 - $65.000</span>
+            </div>
+        </div>
+
+    </main>
+
+    <footer class="bg-black text-white text-center py-4 border-top border-secondary">
+    <p class="mb-1">Benjamín David Elias Sinchicay - Salta, Argentina 2026</p>
+
+```
+<small class="text-secondary">
+    Fuentes:
+    <a href="https://www.adidas.com" class="text-decoration-none text-lila">Adidas</a> |
+    <a href="https://www.vans.com" class="text-decoration-none text-lila">Vans</a> |
+    <a href="https://www.puma.com" class="text-decoration-none text-lila">Puma</a> |
+    <a href="https://www.newbalance.com" class="text-decoration-none text-lila">New Balance</a> |
+    <a href="https://straye.com" class="text-decoration-none text-lila">Straye</a> |
+    <a href="https://unsplash.com" class="text-decoration-none text-lila">Unsplash</a>
+</small>
+```
+
+</footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
